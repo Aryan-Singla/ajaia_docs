@@ -11,11 +11,13 @@
   - `README.md` — Local setup, run instructions, seeded credentials, supported file types, deployment guide
   - `ARCHITECTURE.md` — Priorities, tradeoffs, architecture diagram, data model, security notes, next steps
   - `AI_WORKFLOW.md` — AI tools used, speedups, changes/rejections, verification process
-  - `WALKTHROUGH_SCRIPT.md` — Concise 3–5 minute video walkthrough guide
-  - `WALKTHROUGH_VIDEO_URL.txt` — Walkthrough video link *(update with your Loom/YouTube URL before submitting)*
+  - `WALKTHROUGH_VIDEO_URL.txt` — Walkthrough video link: https://www.loom.com/share/af138b1b538d4f0c9b742dd7b4b19de5
 
-## Live Deployment
-- **Live URL:** *(Deploy via `render.yaml` / `Dockerfile` and paste URL here before submitting)*
+## Submission Links
+- **Live Product URL:** https://ajaia-docs-s14o.onrender.com/
+- **Walkthrough Video (Loom):** https://www.loom.com/share/af138b1b538d4f0c9b742dd7b4b19de5
+- **Google Drive Folder:** https://drive.google.com/drive/folders/1Mg_GIjFpf1b1HYeQPZ82ux5Ro9A6JGum?usp=sharing
+- **GitHub Repository:** https://github.com/Aryan-Singla/ajaia_docs
 
 ## Test Accounts (Seeded Automatically on First Run)
 All seeded accounts support one-click switching inside the UI and also accept standard sign-in:

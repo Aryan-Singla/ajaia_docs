@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  button {
+    cursor: pointer;
+  }
+}
+
+/* TipTap rich-text editor styling */
+.ajaia-editor .ProseMirror {
+  outline: none;
+  min-height: 620px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #1f1f1f;
+}
+
+.ajaia-editor .ProseMirror p.is-editor-empty:first-child::before {
+  color: #9ca3af;
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
+
+.ajaia-editor .ProseMirror h1 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-top: 1.25rem;
+  margin-bottom: 0.75rem;
+  color: #111827;
+  letter-spacing: -0.02em;
+}
+
+.ajaia-editor .ProseMirror h2 {
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-top: 1.35rem;
+  margin-bottom: 0.6rem;
+  color: #111827;
+  letter-spacing: -0.015em;
+}
+
+.ajaia-editor .ProseMirror h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin-top: 1.15rem;
+  margin-bottom: 0.45rem;
+  color: #1f2937;
+}
+
+.ajaia-editor .ProseMirror p {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+}
+
+.ajaia-editor .ProseMirror ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin: 0.6rem 0 0.85rem;
+}
+
+.ajaia-editor .ProseMirror ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin: 0.6rem 0 0.85rem;
+}
+
+.ajaia-editor .ProseMirror li {
+  margin-bottom: 0.3rem;
+}
+
+.ajaia-editor .ProseMirror li p {
+  margin-bottom: 0.2rem;
+}
+
+.ajaia-editor .ProseMirror blockquote {
+  border-left: 3px solid #2563eb;
+  background-color: #f8fafc;
+  padding: 0.65rem 1rem;
+  margin: 1rem 0;
+  border-radius: 0 8px 8px 0;
+  color: #374151;
+}
+
+.ajaia-editor .ProseMirror blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+.ajaia-editor .ProseMirror code {
+  background-color: #f1f5f9;
+  color: #0f172a;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.875em;
+  padding: 0.15rem 0.35rem;
+  border-radius: 4px;
+}
+
+.ajaia-editor .ProseMirror pre {
+  background-color: #0f172a;
+  color: #e2e8f0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  padding: 0.9rem 1.1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+
+.ajaia-editor .ProseMirror pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+.ajaia-editor .ProseMirror hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 1.5rem 0;
+}
+
+.ajaia-editor .ProseMirror a {
+  color: #2563eb;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Clean print / PDF export styles */
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .ajaia-editor .ProseMirror {
+    min-height: auto !important;
+  }
+}
